@@ -1,0 +1,82 @@
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\appsettings.Development.json
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\appsettings.json
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.exe
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.deps.json
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.runtimeconfig.json
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.runtimeconfig.dev.json
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.pdb
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Humanizer.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Microsoft.OpenApi.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.csproj.AssemblyReference.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.AssemblyInfoInputs.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.AssemblyInfo.cs
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.csproj.CoreCompileInputs.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.RazorTargetAssemblyInfo.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\scopedcss\bundle\FinanceDashboard.styles.css
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\staticwebassets\FinanceDashboard.StaticWebAssets.Manifest.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\staticwebassets\FinanceDashboard.StaticWebAssets.Pack.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.FinanceDashboard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.build.FinanceDashboard.props
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.buildMultiTargeting.FinanceDashboard.props
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.buildTransitive.FinanceDashboard.props
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceD.FA62BE47.Up2Date
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\refint\FinanceDashboard.dll
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.pdb
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.genruntimeconfig.cache
+C:\Users\leticia.policeno\OneDrive - Lotus\Área de Trabalho\Ancestral_PET\FinanceDashboard\FinanceDashboard\obj\Debug\net5.0\ref\FinanceDashboard.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\refint\FinanceDashboard.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.pdb
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\appsettings.Development.json
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\appsettings.json
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.exe
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.deps.json
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.runtimeconfig.json
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.runtimeconfig.dev.json
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\FinanceDashboard.pdb
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Humanizer.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Microsoft.OpenApi.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.csproj.AssemblyReference.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.AssemblyInfoInputs.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.AssemblyInfo.cs
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.csproj.CoreCompileInputs.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.RazorTargetAssemblyInfo.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\scopedcss\bundle\FinanceDashboard.styles.css
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\staticwebassets\FinanceDashboard.StaticWebAssets.Manifest.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\staticwebassets\FinanceDashboard.StaticWebAssets.Pack.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.FinanceDashboard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.build.FinanceDashboard.props
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.buildMultiTargeting.FinanceDashboard.props
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\staticwebassets\msbuild.buildTransitive.FinanceDashboard.props
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceD.FA62BE47.Up2Date
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\FinanceDashboard.genruntimeconfig.cache
+C:\Users\letic\Downloads\FinanceDashboard\FinanceDashboard - Copia\FinanceDashboard\obj\Debug\net5.0\ref\FinanceDashboard.dll
